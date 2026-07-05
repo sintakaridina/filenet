@@ -1,0 +1,45 @@
+# --- Build outputs ---
+/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Generated install assets (run: go run ./scripts/export-icons.go)
+/assets/
+
+# --- Secrets & local config (NEVER commit) ---
+config.yaml
+*.local.yaml
+*.local.yml
+.env
+.env.*
+secrets.yaml
+credentials.yaml
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# --- IDE / editor ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Go test / coverage ---
+*.test
+*.out
+coverage/
+coverage.out
+*.prof
+
+# --- Logs & temp ---
+*.log
+/tmp/
+
+# Embedded icon source is tracked (required for go:embed)
+!internal/icon/icon.png

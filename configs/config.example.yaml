@@ -1,0 +1,8 @@
+listen_port: 9876
+peer_host: "192.168.0.2"   # IP of the other PC
+peer_port: 9876
+shared_secret: "change-me-to-a-strong-secret"
+staging_dir: ""
+hotkeys:
+  send: "ctrl+shift+c"
+  paste: "ctrl+shift+v"
